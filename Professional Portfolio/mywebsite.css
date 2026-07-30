@@ -1,0 +1,415 @@
+body {
+    background-color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-container {
+    background-color: #ffffff;
+    border: 3px solid #1246c6;
+    padding: 15px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Name / Logo */
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #0c0c0c;
+}
+
+/* Navigation Links */
+.nav-links {
+    display:flex;
+    gap:40px;
+}
+
+.nav-links a {
+    color: #65b565;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:18px;
+    transition:.3s;
+}
+
+.nav-links a:hover {
+    color: #7c9ef1;
+}
+
+/* Icons */
+.social-icons {
+    display:flex;
+    gap:25px;
+}
+
+.social-icons a{
+    color:#6D071A;
+    font-size:25px;
+    transition:.3s;
+}
+
+.social-icons a:hover {
+    color: #b50505;
+    transform:scale(1.2);
+}
+
+.nav-container a {
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 20px;
+}
+
+.nav-container a:hover {
+    color: #1246c6;
+}
+
+/* Home Section */
+.home {
+    min-height: 10vh;
+    padding: 80px 10%;
+    background: #ffffff;
+}
+
+.zoom-img{
+    border: 2px #121212;
+}
+
+/* Main Layout */
+.home-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+
+.download-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background-color: #ffffff;
+    color: #0c0c0c;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.download-btn:hover {
+    background-color: rgb(124, 158, 241);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.download-btn:active {
+    transform: scale(0.98);
+}
+
+
+h1, h3 {
+    color: #0c0c0c;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table, th, td {
+    border: 1px solid #d3bd94;
+    text-align: center;
+    padding: 6px;
+}
+
+th {
+    background-color: rgba(18, 70, 198, 0.49);
+    color: rgb(12, 12, 12);
+}
+
+th > a {
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #ffffff;
+}
+
+tr:nth-child(odd) {
+    background-color: rgba(28, 86, 230, 0.32);
+}
+
+tr:hover {
+    background-color: #7c9ef1;
+    color: white;
+}
+
+nav{
+    width: 100%;
+    height: 10vh;
+}
+
+.zoom-img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.zoomed {
+    transform: scale(1.75);
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Experience Carousel */
+.experience {
+    background: #ffffff;
+    padding:80px 10%;
+}
+
+.carousel {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+}
+
+.experience-card {
+    width:500px;
+    min-height:300px;
+    background: #ffffff;
+    border:3px solid #0c0c0c;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.2);
+}
+
+.experience-card h2 {
+    color: #0c0c0c;
+    font-size:28px;
+}
+
+.experience-card h3 {
+    color: #0c0c0c;
+    margin:10px 0;
+}
+
+.experience-card p {
+    color:#555;
+    font-style:italic;
+}
+
+.experience-card li {
+    margin:10px 0;
+    line-height:1.5;
+    color: black;
+}
+
+/* Buttons */
+.carousel button {
+    background: #7c9ef1;
+    color: #ffffff;
+    border:none;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    font-size:25px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.carousel button:hover {
+    background: #ec7373;
+    color: #0c0c0c;
+    transform:scale(1.1);
+}
+
+/* Dark mode: changes the theme to a darker color scheme*/
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+
+    .nav-container {
+        background-color: #0c0c0c;
+    }
+
+    .home {
+        background-color: #0c0c0c;
+    }
+
+    tr:nth-child(even) {
+        background-color: #7c9ef1;
+    }
+
+    tr:nth-child(odd) {
+        background-color: #ffffff;
+    }
+
+    .experience-card {
+        width: 500px;
+        min-height: 300px;
+        background: rgba(85, 85, 85, 0.66);
+        border: 3px solid #ffffff;
+        border-radius: 20px;
+        padding: 35px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, .2);
+    }
+
+    .experience-card h2 {
+    color: #ffffff;
+    font-size:28px;
+    }
+
+    .experience-card h3 {
+        color: #ffffff;
+        margin:10px 0;
+    }
+
+    .experience-card p {
+        color: #ffffff;
+        font-style:italic;
+    }
+
+    .experience-card li {
+        margin:10px 0;
+        line-height:1.5;
+        color: #ffffff;
+    }
+
+}
+
+/* ADDITIONS for mobile devices — append to the bottom of mywebsite.css
+/* ---------- Tablet & below (≤ 900px) ---------- */
+@media (max-width: 900px) {
+
+  /* Home section: stack the bio card and resume image instead of side-by-side */
+  .home > div[style*="display: flex"] {
+    flex-direction: column !important;
+  }
+
+  #bio-card {
+    max-width: 90% !important;
+    text-align: center;
+  }
+
+  .zoom-img {
+    width: 260px !important;
+    height: 260px !important;
+    margin-top: 20px;
+  }
+
+  /* Skills table: shrink padding and font so it fits without horizontal scroll */
+  table {
+    width: 100%;
+    font-size: 0.85rem;
+  }
+
+  table td, table th {
+    padding: 8px !important;
+  }
+}
+
+/* ---------- Phone (≤ 600px) ---------- */
+@media (max-width: 600px) {
+
+  /* Nav: stack logo, links, socials, and the toggle vertically */
+  .nav-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 14px;
+  }
+
+  .links a {
+    font-size: 0.95rem;
+  }
+
+  .socials {
+    display: flex;
+    gap: 14px;
+  }
+
+  /* Home section text sizing */
+  #bio-card h1 span {
+    font-size: 1.6rem;
+  }
+
+  #bio-card p {
+    font-size: 0.95rem;
+    padding: 0 10px;
+  }
+
+  .zoom-img {
+    width: 200px !important;
+    height: 200px !important;
+  }
+
+  #download .download-btn {
+    display: inline-block;
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+
+  /* Skills table: allow horizontal scroll instead of squeezing text */
+  section[title="Tools and Technologies"] {
+    overflow-x: auto;
+  }
+
+  section[title="Tools and Technologies"] table {
+    min-width: 480px;
+  }
+
+  /* Education table: stack the two cells instead of side-by-side */
+  #education table,
+  #education tr {
+    display: block;
+    width: 100%;
+  }
+
+  #education td {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Experience carousel: shrink card and arrow buttons to fit small screens */
+  .carousel {
+    gap: 10px;
+  }
+
+  .experience-card {
+    max-width: 85%;
+    padding: 14px;
+  }
+
+  #leftButton,
+  #rightButton {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+  }
+
+  /* Contact section */
+  .contact .title span {
+    font-size: 1.4rem;
+  }
+
+  .reveal-btn {
+    font-size: 0.9rem;
+    padding: 10px 14px;
+  }
+
+  footer #foot span {
+    font-size: 0.75rem;
+    text-align: center;
+    display: block;
+    padding: 0 10px;
+  }
+}
