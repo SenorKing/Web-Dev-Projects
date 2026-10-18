@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Programming Principles Dashboard</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#95C2BD;
+}
+
+header{
+    background:#1f4e79;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:darkturquoise;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,.2);
+}
+
+h2{
+    color:#1f4e79;
+}
+
+button{
+    display:block;
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:none;
+    border-radius:5px;
+    background:#1f4e79;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkblue;
+}
+
+#output{
+    min-height:150px;
+    background:deepskyblue;
+    padding:15px;
+    border-radius:8px;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#1f4e79;
+    color:white;
+}
+#references {
+    background: darkturquoise;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,.2);
+}
+
+#references h2 {
+    color: #1f4e79;
+}
+
+#references li {
+    margin-bottom: 10px;
+}
+</style>
+
+<script>
+
+function showInfo(topic){
+
+    let text = "";
+
+    switch(topic){
+
+        case "survey":
+            text =
+            "<h3>Survey of Programming Languages</h3>" +
+            "<p>Examines programming language paradigms, history, language design, and implementation techniques.</p>";
+            break;
+
+        case "lexical":
+            text =
+            "<h3>Lexical and Syntax Analysis</h3>" +
+            "<p>Lexical analysis converts source code into tokens while syntax analysis verifies grammatical structure.</p>";
+            break;
+
+        case "cfg":
+            text =
+            "<h3>Context-Free Grammars</h3>" +
+            "<p>CFGs define the syntax of programming languages using productions, terminals, and non-terminals.</p>";
+            break;
+
+        case "derivations":
+            text =
+            "<h3>Derivations</h3>" +
+            "<p>Derivations show how a string can be generated from a grammar through successive rule applications.</p>";
+            break;
+    }
+
+    document.getElementById("output").innerHTML = text;
+}
+
+function showAssignment1(){
+
+    document.getElementById("assignmentOutput").innerHTML = `
+        <h3>Assignment 1: Platform for Programming Languages</h3>
+
+        <p><strong>Status:</strong> Completed</p>
+
+        <p>
+        Developed a web-based Programming Languages Dashboard using
+        HTML, CSS, and JavaScript. The dashboard serves as a central
+        platform for course materials and assignment outputs.
+        </p>
+
+        <ul>
+            <li>Programming Languages Topics</li>
+            <li>Educational Articles</li>
+            <li>Online Compiler Links</li>
+            <li>Assignment Launcher and Output Viewer</li>
+            <li>References Section</li>
+        </ul>
+
+        <p>
+        This dashboard provides access to course resources and serves
+        as a container for future programming language assignments.
+        </p>
+    `;
+}
+
+function showAssignment3(){
+
+    document.getElementById("assignmentOutput").innerHTML = `
+        <h3>Assignment 3: Lexical and Syntax Analysis</h3>
+
+        <p><strong>Status:</strong> Completed</p>
+
+        <p>
+        This project demonstrates lexical analysis and syntax analysis.
+        The lexical analyzer converts source code into tokens, while
+        the parser verifies that the token stream conforms to the
+        grammar of the language.
+        </p>
+
+        <h4>Topics Covered</h4>
+
+        <ul>
+            <li>Token Recognition</li>
+            <li>Lexical Scanning</li>
+            <li>Parsing</li>
+            <li>Syntax Validation</li>
+            <li>Grammar Rules</li>
+        </ul>
+
+        <p>
+            <a href="assignment03.txt" target="_blank">
+                View Complete Output
+            </a>
+        </p>
+    `;
+}
+
+function showAssignment3(){
+
+    document.getElementById("assignmentOutput").innerHTML = `
+        <h3>Assignment 3: Lexical and Syntax Analysis</h3>
+
+        <p><strong>Status:</strong> Completed</p>
+
+        <p>
+        This project demonstrates lexical analysis and syntax
+        analysis for a programming language. The lexer converts
+        source code into tokens while the parser validates the
+        program structure according to grammar rules.
+        </p>
+
+        <img src="lexical_analysis.png"
+             style="max-width:100%;">
+
+        <p>
+            <a href="lexical_output.txt" target="_blank">
+                View Complete Output
+            </a>
+        </p>
+    `;
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Principles of Programming Languages</h1>
+    <p>Course Platform for Assignments and Resources</p>
+    <p>Andre King</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+    <button onclick="showInfo('survey')">
+    Survey of Programming Languages
+    </button>
+
+    <button onclick="showInfo('lexical')">
+        Lexical and Syntax Analysis
+    </button>
+
+    <button onclick="showInfo('cfg')">
+        Context-Free Grammars
+    </button>
+
+    <button onclick="showInfo('derivations')">
+        Derivations
+    </button>
+
+    <div id="output">
+        Select a topic!
+    </div>
+</div>
+
+<div class="card">
+    <h2>Programming Languages Articles</h2>
+
+    <button onclick="window.open('https://en.wikipedia.org/wiki/Programming_language')">
+        Programming Languages Overview
+    </button>
+
+    <button onclick="window.open('https://en.wikipedia.org/wiki/Lexical_analysis')">
+        Lexical Analysis
+    </button>
+
+    <button onclick="window.open('https://en.wikipedia.org/wiki/Parsing')">
+        Syntax Analysis
+    </button>
+
+    <button onclick="window.open('https://en.wikipedia.org/wiki/Context-free_grammar')">
+        Context-Free Grammars
+    </button>
+</div>
+
+<div class="card">
+    <h2>Online Compilers</h2>
+
+    <button onclick="window.open('https://www.onlinegdb.com/')">
+        OnlineGDB
+    </button>
+
+    <button onclick="window.open('https://replit.com/')">
+        Replit
+    </button>
+
+    <button onclick="window.open('https://www.programiz.com/')">
+        Programiz
+    </button>
+
+    <button onclick="window.open('https://www.jdoodle.com/')">
+        JDoodle
+    </button>
+
+</div>
+
+<div class="card">
+    <h2>Completed Assignments</h2>
+
+    <button onclick="showAssignment1()">
+        Assignment 1 - Platform for Programming Languages
+    </button>
+
+    <button onclick="alert('Assignment 2 Placeholder')">
+        Assignment 2 - Survey of Programming Languages
+    </button>
+
+    <button onclick="showAssignment3()">
+        Assignment 3 - Lexical and Syntax Analysis
+    </button>
+
+    <button onclick="alert('Assignment 4 Placeholder')">
+        Assignment 4 - Context-Free Grammars and Derivations
+    </button>
+
+    <div id="assignmentOutput">
+        Select an assignment to view details...
+    </div>
+
+</div>
+...
+
+</div>
+
+<!-- References Section -->
+<section id="references">
+    <h2>References</h2>
+
+<ol>
+    <li>Programming Language Pragmatics, Michael Scott.</li>
+
+    <li>
+        <a href="https://www.geeksforgeeks.org/computer-science-fundamentals/introduction-to-programming-languages/"
+                   target="_blank">
+                   Introduction to Programming_language - GeeksforGeeks
+        </a>
+    </li>
+
+    <li>
+        <a href="https://linguistics.stackexchange.com/questions/27154/context-free-grammars"
+                   target="_blank">
+                   Context-free_grammar - linguistics.stackexchange.com
+        </a>
+    </li>
+
+    <li>
+        <a href="https://www.ibm.com/docs/en/cics-ts/5.6.0?topic=data-parsing"
+                   target="_blank">
+                   Parsing - IBM.com
+        </a>
+    </li>
+</ol>
+</section>
+
+
+<footer>
+    Programming Principles Dashboard | CSCI Course Project
+
+</footer>
+
+</body>
+</html>
